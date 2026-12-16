@@ -1,5 +1,13 @@
 [
  {
+  "run_at": "2026-12-16",
+  "mode": "Catch-up run (1 Nov to 16 Dec)",
+  "leads_added": 0,
+  "leads_updated": 5,
+  "excluded": 0,
+  "sources_checked": "Inc42 weekly funding roundups Nov 2 to Dec 11, Entrepreneur India weekly roundup, YourStory, Inc42, ThePrint, Business Standard, Quantum Insider/Quantum Computing Report; targeted searches for 24 tracked companies (last_verified set for those). Other rows were covered only by the roundup scan."
+ },
+ {
   "run_at": "2026-10-31",
   "mode": "Overnight evidence pass",
   "leads_added": 0,

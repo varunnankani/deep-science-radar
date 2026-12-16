@@ -707,5 +707,33 @@
   "type": "Not classified",
   "aliases": [],
   "website": null
+ },
+ {
+  "id": "adia",
+  "name": "Abu Dhabi Investment Authority",
+  "type": "Sovereign or asset manager",
+  "aliases": [
+   "Abu Dhabi Investment Authority (subsidiary)",
+   "ADIA"
+  ],
+  "website": null
+ },
+ {
+  "id": "antariksh-venture-capital-fund",
+  "name": "Antariksh Venture Capital Fund",
+  "type": "Venture fund",
+  "aliases": [
+   "AVCF"
+  ],
+  "website": null
+ },
+ {
+  "id": "innoven-capital",
+  "name": "InnoVen Capital",
+  "type": "Venture debt",
+  "aliases": [
+   "InnoVen Capital India Fund II"
+  ],
+  "website": null
  }
 ]

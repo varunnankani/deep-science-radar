@@ -253,16 +253,16 @@
   "tech": "Full-flow staged-combustion methane-oxygen rocket engine for medium-lift launch",
   "problem": "India needs reusable, high-thrust engines to compete on launch cost",
   "eli12": "A rocket engine burns fuel and oxygen to push the rocket up. This design pre-burns both before the main chamber, which squeezes more push out of every kilo of fuel and is gentler on the parts, so the engine can fly again. Only SpaceX has flown this kind of engine. It's very hard because the pumps and pipes run hot and at crushing pressure.",
-  "signal_type": "Grant",
-  "signal": "Selected for IN-SPACe Technology Adoption Fund support",
+  "signal_type": "Funding",
+  "signal": "$75M Series A led by Peak XV Partners, with an ADIA subsidiary participating",
   "source_name": "YourStory",
-  "source_url": "https://yourstory.com/2026/06/in-space-selects-3-startups-funding-technology-adoption-fund",
-  "signal_date": "2026-06-12",
+  "source_url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
+  "signal_date": "2026-11-30",
   "first_found": "2026-10-31",
-  "funding": "~$7M early round (2025) plus IN-SPACe TAF award",
+  "funding": "$75M Series A (Nov 2026) led by Peak XV; earlier ~$10M seed led by BanyanCo; IN-SPACe TAF award",
   "stage": 2,
   "stage_label": "Working prototype",
-  "entry_window": "Next raise: Series A",
+  "entry_window": "Next raise: Series B",
   "fit": 5,
   "team": 4,
   "market": 4,
@@ -270,17 +270,17 @@
   "confidence": "Medium",
   "uncontested": "No: VC/angel-backed",
   "diligence": true,
-  "why": "A government grant on top of private money is a co-signal that the hardest engine cycle is being taken seriously; reusability is the cost lever in launch.",
+  "why": "One of the largest early institutional rounds in Indian private space; the money now has to turn into hot-fire data and a flight vehicle.",
   "rdi_sector": "Space",
   "trl": "TRL 4–5 (est.)",
   "rdi_eligibility": "Demonstrated milestone suggests TRL 4+; eligibility unverified",
   "rdi_route": "TDB",
-  "round_tab": "Seed",
-  "latest_round": "Seed · ~$10M · Jul 2025",
-  "lead_investor": "BanyanCo",
+  "round_tab": "Series A",
+  "latest_round": "Series A · $75M · Nov 2026",
+  "lead_investor": "Peak XV Partners",
   "lead_partner": "Not named in coverage",
   "founder_snapshot": "Co-founded by CoinDCX co-founder Neeraj Khandelwal with senior ISRO scientists Devakumar Thammisetty, Pawan Kumar and Prashant M; about 10 ex-ISRO scientists on board.",
-  "next_raise": "Next raise: Series A",
+  "next_raise": "Next raise: Series B",
   "global_peers": [
    {
     "name": "SpaceX Raptor",
@@ -369,34 +369,38 @@
    ]
   },
   "investors": [
+   "Peak XV Partners",
+   "Abu Dhabi Investment Authority (subsidiary)",
    "BanyanCo"
   ],
   "institution_tags": [
    "ISRO alumni"
   ],
   "last_funding": {
-   "stage": "Seed",
-   "amount": "~$10M",
-   "date": "2025-07",
-   "lead": "BanyanCo",
+   "stage": "Series A",
+   "amount": "$75M",
+   "date": "2026-11",
+   "lead": "Peak XV Partners",
    "status": "Completed"
   },
   "latest_signal": {
-   "kind": "Grant",
-   "summary": "Selected for IN-SPACe's Technology Adoption Fund for its full-flow staged-combustion engine",
-   "event_date": "2026-06-12",
-   "source_date": "2026-06-12"
+   "kind": "Funding",
+   "summary": "$75M Series A led by Peak XV Partners, with an ADIA subsidiary participating",
+   "event_date": "2026-11-30",
+   "source_date": "2026-11-30"
   },
   "trl_estimate": "TRL 4–5 (est.)",
   "trl_basis": "Engine unveiled (ThePrint); IN-SPACe selected it for technology adoption support. No hot-fire duration data in coverage",
   "rdi_status": "Demonstrated milestone suggests TRL 4+; eligibility unverified",
   "demonstrated": [
    "Full-flow engine design unveiled",
-   "Government co-funding through IN-SPACe"
+   "Government co-funding through IN-SPACe",
+   "$75M Series A from Peak XV, sized to carry it to a first orbital launch"
   ],
   "unproven": [
    "Sustained hot-fire tests and reuse",
-   "Cost per tonne of thrust"
+   "Cost per tonne of thrust",
+   "First orbital launch, targeted for early 2029"
   ],
   "would_change": [
    "Published hot-fire durations and restart counts",
@@ -432,9 +436,9 @@
    "ip": null
   },
   "role": "Core",
-  "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
-  "last_changed": "2026-10-31",
+  "assessed_on": "2026-12-16",
+  "last_verified": "2026-12-16",
+  "last_changed": "2026-12-16",
   "evidence_confidence": "Medium",
   "institutions": [
    {
@@ -449,15 +453,23 @@
   "tech_approach": "Staged-combustion rocket engines",
   "investor_edges": [
    {
-    "name": "BanyanCo",
+    "name": "Peak XV Partners",
     "role": "Lead",
-    "round": "Seed",
-    "date": "2025-07"
+    "round": "Series A",
+    "date": "2026-11"
+   },
+   {
+    "name": "Abu Dhabi Investment Authority (subsidiary)",
+    "role": "Participant"
+   },
+   {
+    "name": "BanyanCo",
+    "role": "Participant"
    }
   ],
   "team_basis": "4 of 4 team factors have evidence",
   "date_added": "2026-10-31",
-  "last_substantive_update": "2026-10-31",
+  "last_substantive_update": "2026-12-16",
   "dates_note": "Event date is when it happened; source date is when it was reported.",
   "bottlenecks": [
    "Getting to orbit cheaply"
@@ -473,11 +485,11 @@
   "tech": "In-orbit computing for satellites, plus an AI-powered star tracker",
   "problem": "Satellites send raw data down for processing, which is slow and bandwidth-hungry",
   "eli12": "Satellites take huge pictures but have to beam them all down to Earth before anyone can use them, like mailing every photo you take to a lab. TakeMe2Space puts a small computer on the satellite so it can do the work up there and send only the answer. Its star tracker works like a sailor using stars to know which way the ship is pointing.",
-  "signal_type": "Grant",
-  "signal": "Selected for IN-SPACe Technology Adoption Fund (AI star tracker)",
-  "source_name": "YourStory",
-  "source_url": "https://yourstory.com/2026/06/in-space-selects-3-startups-funding-technology-adoption-fund",
-  "signal_date": "2026-06-12",
+  "signal_type": "Technical milestone",
+  "signal": "MOI-1A in-orbit computing satellite launched on SpaceX Transporter-18, replacing MOI-1 lost on PSLV-C62; MOI-1B slated for an ISRO SSLV",
+  "source_name": "Inc42",
+  "source_url": "https://inc42.com/buzz/takeme2space-satleo-eon-space-labs-launch-payloads-aboard-spacex-falcon-9/",
+  "signal_date": "2026-10-02",
   "first_found": "2026-10-31",
   "funding": "$5M seed (Jan 2026), Chiratae Ventures; ₹5.5 Cr pre-seed (2025), Seafund; IN-SPACe TAF award",
   "stage": 3,
@@ -591,17 +603,18 @@
    "status": "Completed"
   },
   "latest_signal": {
-   "kind": "Grant",
-   "summary": "Selected for IN-SPACe's Technology Adoption Fund for an AI-powered star tracker",
-   "event_date": "2026-06-12",
-   "source_date": "2026-06-12"
+   "kind": "Technical milestone",
+   "summary": "MOI-1A in-orbit computing satellite launched on SpaceX Transporter-18, replacing MOI-1 lost on PSLV-C62; MOI-1B slated for an ISRO SSLV",
+   "event_date": "2026-10-02",
+   "source_date": "2026-10-02"
   },
   "trl_estimate": "TRL 6–7 (est.)",
   "trl_basis": "Payloads flown twice on ISRO's POEM platform; ran external code in orbit on its MOI-TD mission",
   "rdi_status": "Demonstrated milestone suggests TRL 4+; eligibility unverified",
   "demonstrated": [
    "Two in-orbit missions on ISRO's POEM",
-   "Uplinked AI models and ran third-party code in orbit"
+   "Uplinked AI models and ran third-party code in orbit",
+   "MOI-1A launched Oct 2026; 23 customers signed for in-orbit inference"
   ],
   "unproven": [
    "Whether customers pay for compute in space",
@@ -645,8 +658,8 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
-  "last_changed": "2026-10-31",
+  "last_verified": "2026-12-16",
+  "last_changed": "2026-12-16",
   "evidence_confidence": "Medium",
   "institutions": [
    {
@@ -701,7 +714,7 @@
   ],
   "team_basis": "4 of 4 team factors have evidence",
   "date_added": "2026-10-31",
-  "last_substantive_update": "2026-10-31",
+  "last_substantive_update": "2026-12-16",
   "dates_note": "Event date is when it happened; source date is when it was reported.",
   "bottlenecks": [
    "Computing in space"
@@ -880,7 +893,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [
@@ -1101,7 +1114,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Low",
   "institutions": [
@@ -1978,7 +1991,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "High",
   "institutions": [
@@ -2229,7 +2242,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [
@@ -2465,7 +2478,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Low",
   "institutions": [
@@ -3373,7 +3386,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [
@@ -3843,7 +3856,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "High",
   "institutions": [
@@ -4339,7 +4352,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [
@@ -4559,7 +4572,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "High",
   "institutions": [
@@ -5272,7 +5285,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [
@@ -6334,7 +6347,7 @@
   },
   "role": "Benchmark",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [
@@ -6568,7 +6581,7 @@
   },
   "role": "Benchmark",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [
@@ -6836,7 +6849,7 @@
   },
   "role": "Benchmark",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [
@@ -7298,7 +7311,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Low",
   "institutions": [
@@ -7364,11 +7377,11 @@
   "tech": "Quantum computers combined with AI for enterprise problems",
   "problem": "India wants its own quantum computing capability",
   "eli12": "Normal computers think in 0s and 1s. Quantum computers use particles that can be both at once, which could crack certain problems, like designing new materials, far faster. QpiAI builds these machines in India. The hard part is keeping the fragile quantum bits stable long enough to compute.",
-  "signal_type": "Funding news",
-  "signal": "$32M Series A co-led by Avataar Ventures and the National Quantum Mission",
-  "source_name": "SiliconANGLE",
-  "source_url": "https://siliconangle.com/?p=704052",
-  "signal_date": "2025-07-17",
+  "signal_type": "Funding",
+  "signal": "₹50 Cr in debt (non-convertible debentures) from InnoVen Capital India Fund II; last equity round remains the $32M Series A",
+  "source_name": "YourStory",
+  "source_url": "https://yourstory.com/2026/10/qpiai-secures-rs-50-cr-debt-financing-from-innoven-capital",
+  "signal_date": "2026-10",
   "first_found": "2026-10-31",
   "funding": "$32M Series A (Jul 2025), Avataar Ventures & National Quantum Mission",
   "stage": 3,
@@ -7449,7 +7462,8 @@
   },
   "investors": [
    "Avataar Ventures",
-   "National Quantum Mission"
+   "National Quantum Mission",
+   "InnoVen Capital"
   ],
   "institution_tags": [],
   "last_funding": {
@@ -7461,9 +7475,9 @@
   },
   "latest_signal": {
    "kind": "Funding",
-   "summary": "$32M Series A co-led by Avataar Ventures and the National Quantum Mission",
-   "event_date": "2025-07-17",
-   "source_date": "2025-07-17"
+   "summary": "₹50 Cr in debt (non-convertible debentures) from InnoVen Capital India Fund II; last equity round remains the $32M Series A",
+   "event_date": "",
+   "source_date": "2026-10"
   },
   "trl_estimate": "TRL 5–6 (est.)",
   "trl_basis": "Builds quantum machines, assembling about 80% in-house",
@@ -7514,8 +7528,8 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
-  "last_changed": "2026-10-31",
+  "last_verified": "2026-12-16",
+  "last_changed": "2026-12-16",
   "evidence_confidence": "Medium",
   "institutions": [
    {
@@ -7560,11 +7574,15 @@
     "role": "Lead",
     "round": "Series A",
     "date": "2025-07"
+   },
+   {
+    "name": "InnoVen Capital",
+    "role": "Participant"
    }
   ],
   "team_basis": "4 of 4 team factors have evidence",
   "date_added": "2026-10-31",
-  "last_substantive_update": "2026-10-31",
+  "last_substantive_update": "2026-12-16",
   "dates_note": "Event date is when it happened; source date is when it was reported.",
   "bottlenecks": [
    "Hard optimisation problems"
@@ -7743,7 +7761,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [
@@ -8177,7 +8195,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Low",
   "institutions": [],
@@ -8214,17 +8232,17 @@
   "tech": "Large Earth-observation AI model as India's foundation platform for remote sensing",
   "problem": "Satellite data is hard for users to turn into decisions",
   "eli12": "Satellites take millions of pictures of Earth. SatSure trains AI to read those pictures and answer questions, like how healthy a farm is or where a road was built. The hard part is turning pictures into answers people will pay for.",
-  "signal_type": "Grant",
-  "signal": "Selected for IN-SPACe Technology Adoption Fund (Jun 2026)",
+  "signal_type": "Funding",
+  "signal": "₹60 Cr (about $7M) from the Antariksh Venture Capital Fund as part of an ongoing ₹200 Cr round; round expected to close by Dec 2026",
   "source_name": "YourStory",
-  "source_url": "https://yourstory.com/2026/06/in-space-selects-3-startups-funding-technology-adoption-fund",
-  "signal_date": "2026-06-12",
+  "source_url": "https://yourstory.com/2026/11/spacetech-firm-satsure-raises-rs-60-cr-from-antariksh-fund",
+  "signal_date": "2026-11-20",
   "first_found": "2026-10-31",
   "funding": "$15M Series A (Aug 2023, equity and debt), co-led by Baring PE India and Promus Ventures; IN-SPACe TAF award (Jun 2026)",
   "stage": 4,
   "stage_label": "Scale-up underway",
-  "entry_window": "Next raise: not tracked yet",
-  "next_raise": "Next raise: not tracked yet",
+  "entry_window": "Next raise: ongoing round (about ₹200 Cr), expected to close by Dec 2026",
+  "next_raise": "Next raise: ongoing round (about ₹200 Cr), expected to close by Dec 2026",
   "fit": 4,
   "team": null,
   "market": 4,
@@ -8332,7 +8350,8 @@
    "Omidyar Network India",
    "xto10x",
    "Force Ventures",
-   "Luckbox Ventures"
+   "Luckbox Ventures",
+   "Antariksh Venture Capital Fund"
   ],
   "institution_tags": [],
   "last_funding": {
@@ -8343,10 +8362,10 @@
    "status": "Completed"
   },
   "latest_signal": {
-   "kind": "Grant",
-   "summary": "Selected for IN-SPACe's Technology Adoption Fund for a large Earth-observation model",
-   "event_date": "2026-06-12",
-   "source_date": "2026-06-12"
+   "kind": "Funding",
+   "summary": "₹60 Cr (about $7M) from the Antariksh Venture Capital Fund as part of an ongoing ₹200 Cr round; round expected to close by Dec 2026",
+   "event_date": "2026-11-20",
+   "source_date": "2026-11-21"
   },
   "trl_estimate": null,
   "trl_basis": "Grant for a foundation model; no model release in coverage",
@@ -8382,8 +8401,8 @@
   },
   "role": "Benchmark",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
-  "last_changed": "2026-10-31",
+  "last_verified": "2026-12-16",
+  "last_changed": "2026-12-16",
   "evidence_confidence": "Low",
   "institutions": [
    {
@@ -8450,11 +8469,15 @@
     "role": "Participant",
     "round": null,
     "date": null
+   },
+   {
+    "name": "Antariksh Venture Capital Fund",
+    "role": "Participant"
    }
   ],
   "team_basis": "0 of 4 team factors have evidence",
   "date_added": "2026-10-31",
-  "last_substantive_update": "2026-10-31",
+  "last_substantive_update": "2026-12-16",
   "dates_note": "Event date is when it happened; source date is when it was reported.",
   "bottlenecks": [
    "New ways to see Earth from orbit"
@@ -8843,7 +8866,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Low",
   "institutions": [
@@ -8897,11 +8920,11 @@
   "tech": "Thermal and optical imaging satellites in low Earth orbit",
   "problem": "High-resolution thermal data from space is scarce",
   "eli12": "Thermal cameras see heat instead of light, like night-vision goggles. SatLeo puts them on satellites to spot heat from cities, crops, factories or fires. The hard part is getting sharp thermal pictures from hundreds of kilometres up.",
-  "signal_type": "Funding news",
-  "signal": "$2.2M seed led by Unicorn India Ventures; letters of intent over $42M; TAPAS-1 payload at TRL 8",
+  "signal_type": "Technical milestone",
+  "signal": "TAPAS-1 thermal payload launched on SpaceX Transporter-18 aboard Dhruva Space's LEAP-2; in-orbit tests pending",
   "source_name": "Inc42",
-  "source_url": "https://inc42.com/buzz/satleo-labs-raises-2-2-mn-to-advance-thermal-satellite-intelligence-platform/",
-  "signal_date": "2026-04-06",
+  "source_url": "https://inc42.com/buzz/takeme2space-satleo-eon-space-labs-launch-payloads-aboard-spacex-falcon-9/",
+  "signal_date": "2026-10-02",
   "first_found": "2026-10-31",
   "funding": "$2.2M seed (Apr 2026) after $3.3M pre-seed (2025); ~$5.5M total",
   "stage": 3,
@@ -9018,10 +9041,10 @@
    "status": "Completed"
   },
   "latest_signal": {
-   "kind": "Funding",
-   "summary": "$2.2M seed; letters of intent over $42M; TAPAS-1 thermal payload at TRL 8",
-   "event_date": "2026-04-06",
-   "source_date": "2026-04-06"
+   "kind": "Technical milestone",
+   "summary": "TAPAS-1 thermal payload launched on SpaceX Transporter-18 aboard Dhruva Space's LEAP-2; in-orbit tests pending",
+   "event_date": "2026-10-02",
+   "source_date": "2026-10-02"
   },
   "trl_estimate": "TRL 7 (est.)",
   "trl_basis": "TAPAS-1 thermal payload launched on SpaceX Transporter-18 aboard Dhruva Space LEAP-2 on 2026-10-02; in-orbit tests pending (Inc42, Oct 2026)",
@@ -9072,8 +9095,8 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
-  "last_changed": "2026-10-31",
+  "last_verified": "2026-12-16",
+  "last_changed": "2026-12-16",
   "evidence_confidence": "Medium",
   "institutions": [
    {
@@ -9130,7 +9153,7 @@
   ],
   "team_basis": "4 of 4 team factors have evidence",
   "date_added": "2026-10-31",
-  "last_substantive_update": "2026-10-31",
+  "last_substantive_update": "2026-12-16",
   "dates_note": "Event date is when it happened; source date is when it was reported.",
   "bottlenecks": [
    "New ways to see Earth from orbit"
@@ -9699,7 +9722,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Low",
   "institutions": [
@@ -11454,7 +11477,7 @@
   },
   "role": "Core",
   "assessed_on": "2026-10-31",
-  "last_verified": "2026-10-31",
+  "last_verified": "2026-12-16",
   "last_changed": "2026-10-31",
   "evidence_confidence": "Medium",
   "institutions": [

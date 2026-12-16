@@ -747,5 +747,47 @@
   "company": "NuSynth Technologies",
   "kind": "Correction",
   "summary": "Location corrected from Bengaluru to Mysuru, per funding coverage."
+ },
+ {
+  "date": "2026-12-16",
+  "company_id": "astrobase",
+  "company": "Astrobase Space Technologies",
+  "kind": "New round",
+  "summary": "Closed a $75M Series A led by Peak XV Partners with an ADIA subsidiary participating; reclassified from Seed to Series A."
+ },
+ {
+  "date": "2026-12-16",
+  "company_id": "astrobase",
+  "company": "Astrobase Space Technologies",
+  "kind": "Stage reclassified",
+  "summary": "Moved from the Seed tab to Series A after the Peak XV-led round."
+ },
+ {
+  "date": "2026-12-16",
+  "company_id": "satsure",
+  "company": "SatSure",
+  "kind": "New signal",
+  "summary": "Took ₹60 Cr from the Antariksh Venture Capital Fund as part of an ongoing ₹200 Cr round."
+ },
+ {
+  "date": "2026-12-16",
+  "company_id": "qpiai",
+  "company": "QpiAI",
+  "kind": "New signal",
+  "summary": "Raised ₹50 Cr in venture debt from InnoVen Capital; last equity round unchanged."
+ },
+ {
+  "date": "2026-12-16",
+  "company_id": "takeme2space",
+  "company": "TakeMe2Space (TM2SPACE)",
+  "kind": "New signal",
+  "summary": "MOI-1A orbital computing satellite launched on SpaceX Transporter-18 (2 Oct 2026)."
+ },
+ {
+  "date": "2026-12-16",
+  "company_id": "satleo",
+  "company": "SatLeo Labs",
+  "kind": "New signal",
+  "summary": "TAPAS-1 thermal payload launched on SpaceX Transporter-18 aboard Dhruva Space LEAP-2 (2 Oct 2026)."
  }
 ]
