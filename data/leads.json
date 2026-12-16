@@ -11721,5 +11721,489 @@
   "bottlenecks": [
    "Electric mobility"
   ]
+ },
+ {
+  "first_found": "2026-12-16",
+  "date_added": "2026-12-16",
+  "assessed_on": "2026-12-16",
+  "last_verified": "2026-12-16",
+  "last_changed": "2026-12-16",
+  "last_substantive_update": "2026-12-16",
+  "dates_note": "Event date is when it happened; source date is when it was reported.",
+  "rdi_status": "Demonstrated milestone suggests TRL 4+; eligibility unverified",
+  "rdi_eligibility": "Demonstrated milestone suggests TRL 4+; eligibility unverified",
+  "rdi_route": "TDB",
+  "role": "Core",
+  "uncontested": "No: VC-backed",
+  "diligence": true,
+  "peers_source": "Claude's comparison from general knowledge, not from the cited source",
+  "id": "piersight",
+  "company": "PierSight",
+  "founders": "Gaurav Seth, Vinit Bansal",
+  "institution": "Ex-ISRO and National Instruments founders",
+  "location": "Ahmedabad",
+  "sector": "Space & earth observation",
+  "tech": "Satellites that carry both synthetic aperture radar (SAR) and ship-tracking (AIS/VDES) receivers, for all-weather maritime surveillance",
+  "problem": "Ships can switch off their tracking beacons, and optical satellites can't see through cloud or at night, so most activity at sea goes unwatched",
+  "eli12": "Ships broadcast where they are, but a ship doing something shady can just turn that off. Radar on a satellite bounces microwaves off the sea and can spot a ship's hull at night or through clouds. PierSight puts the radar and the beacon listener on the same satellite, so it can match every ship it sees with what that ship says about itself, and flag the ones that stay silent.",
+  "signal_type": "Technical milestone",
+  "signal": "Qualification model of Varuna 2.0, its first commercial SAR + AIS satellite, completed integration and structural (vibration) testing",
+  "source_name": "DeshGujarat",
+  "source_url": "https://deshgujarat.com/2026/11/10/gujarat-space-tech-startup-piersight-completes-key-testing-of-varuna-2-0-maritime-surveillance-satellite/",
+  "signal_date": "2026-11-09",
+  "funding": "$8M total across pre-seed (All In Capital, 2023), $6M seed co-led by Alpha Wave and Elevation (Jan 2024) and a seed extension (May 2025)",
+  "stage": 3,
+  "stage_label": "Pilot / first silicon",
+  "entry_window": "Next raise: Series A",
+  "next_raise": "Next raise: Series A",
+  "fit": 5,
+  "team": 4,
+  "market": 4,
+  "ip": null,
+  "confidence": "High",
+  "evidence_confidence": "High",
+  "why": "A radar demo has already flown; the commercial satellite is the test of whether the low-power SAR design works at a price that supports a 32-satellite constellation.",
+  "rdi_sector": "Space",
+  "trl": "TRL 6 (est.)",
+  "trl_estimate": "TRL 6 (est.)",
+  "trl_basis": "Varuna SAR demonstrator flew on ISRO's PSLV POEM in Dec 2024; Varuna 2.0 qualification model passed structural and vibration testing (Nov 2026)",
+  "round_tab": "Seed",
+  "latest_round": "Seed · Undisclosed · May 2025",
+  "lead_investor": "Not named in coverage",
+  "lead_partner": "Not named in coverage",
+  "founder_snapshot": "Gaurav Seth (CEO) spent about eight years on SAR projects as an ISRO scientist; Vinit Bansal (CTO) came from National Instruments, working on DRDO and ISRO projects. Founded 2023; team of about 60–70.",
+  "global_peers": [
+   {
+    "name": "ICEYE",
+    "region": "Finland",
+    "note": "Small SAR satellite constellation, including maritime monitoring"
+   },
+   {
+    "name": "Capella Space",
+    "region": "US",
+    "note": "Commercial SAR constellation"
+   },
+   {
+    "name": "Spire Global",
+    "region": "US",
+    "note": "Satellite AIS ship tracking"
+   }
+  ],
+  "judge_on": [
+   "Varuna 2.0 launch date and first SAR images from orbit",
+   "Paid maritime customers (navies, coast guards, insurers) signed before launch",
+   "Cost per satellite against the plan for a 32-satellite constellation"
+  ],
+  "website": "https://piersight.space",
+  "linkedin": null,
+  "clients": {
+   "status": "Potential",
+   "items": [
+    "Navies and coast guards (exclusive economic zone monitoring)",
+    "Fisheries enforcement",
+    "Maritime insurers",
+    "Port operators"
+   ],
+   "note": "KSAT and Vake are exploring integration of its data (KSAT, 2026)."
+  },
+  "financials": {
+   "rows": [
+    {
+     "fy": "FY25",
+     "revenue": "₹5.1 Cr+",
+     "net": "Not in source"
+    }
+   ],
+   "source": "https://inc42.com/company/piersight-space/funding",
+   "note": "Inc42 Datalabs also lists total funding of $14.6M+, higher than the $8M the company has announced."
+  },
+  "team_strengths": [
+   "Founders have built SAR and RF hardware for ISRO and DRDO programmes",
+   "Built and flew a SAR demonstrator in about nine months"
+  ],
+  "team_gaps": [
+   "No named commercial or government-sales lead in coverage",
+   "Constellation finance will need a larger round than any raised so far"
+  ],
+  "founders_detail": [
+   {
+    "name": "Gaurav Seth",
+    "role": "Co-founder and CEO",
+    "background": "Former ISRO scientist, about eight years on SAR projects"
+   },
+   {
+    "name": "Vinit Bansal",
+    "role": "Co-founder and CTO",
+    "background": "Former National Instruments engineer on DRDO and ISRO projects"
+   }
+  ],
+  "rubric": {
+   "business": [
+    "Signed launch, data or servicing contracts, not just MoUs",
+    "Government and defence anchor customers (IN-SPACe, ISRO, armed forces)",
+    "Repeat customers after the first mission"
+   ],
+   "financial": [
+    "Revenue per satellite or per mission",
+    "Capital needed to reach first flight and how much is non-dilutive (grants, RDI debt)",
+    "Gross margin once in operation",
+    "Months of runway against the next flight date"
+   ],
+   "technical": [
+    "Flight heritage: hardware that has actually flown",
+    "Qualification tests passed (thermal-vacuum, vibration)",
+    "Schedule slippage against announced mission dates"
+   ]
+  },
+  "investors": [
+   "Alpha Wave Ventures",
+   "Elevation Capital",
+   "All In Capital",
+   "Techstars",
+   "Sustainable Ocean Alliance",
+   "CE-Ventures"
+  ],
+  "institution_tags": [
+   "ISRO"
+  ],
+  "last_funding": {
+   "stage": "Seed",
+   "amount": "Undisclosed",
+   "date": "2025-05",
+   "lead": "Not named in coverage",
+   "status": "Completed"
+  },
+  "latest_signal": {
+   "kind": "Technical milestone",
+   "summary": "Varuna 2.0 qualification model completed integration and structural testing; KSAT says the satellite now launches in 2027 (earlier target was mid-2026)",
+   "event_date": "2026-11-09",
+   "source_date": "2026-11-10"
+  },
+  "demonstrated": [
+   "SAR demonstrator Varuna flown on PSLV POEM (Dec 2024)",
+   "Varuna 2.0 qualification model passed structural and vibration tests"
+  ],
+  "unproven": [
+   "Image quality from the commercial SAR + AIS satellite",
+   "Whether paying customers sign before the constellation exists"
+  ],
+  "would_change": [
+   "Varuna 2.0 launch and first commercial images",
+   "A government or navy data contract"
+  ],
+  "team_factors": {
+   "domain": {
+    "score": 5,
+    "evidence": "CEO was an ISRO SAR scientist; CTO built test systems for DRDO and ISRO at National Instruments"
+   },
+   "commercial": null,
+   "complementarity": {
+    "score": 4,
+    "evidence": "Radar science (CEO) paired with hardware and instrumentation engineering (CTO)"
+   },
+   "execution": {
+    "score": 4,
+    "evidence": "Demo satellite built in about nine months and flown; commercial satellite through structural qualification, though the launch has slipped from mid-2026 to 2027"
+   }
+  },
+  "team_basis": "3 of 4 team factors have evidence",
+  "factor_evidence": {
+   "fit": {
+    "score": 5,
+    "rationale": "Space hardware with a hard RF core, and a dual-use maritime and defence buyer"
+   },
+   "market": {
+    "score": 4,
+    "rationale": "Maritime domain awareness, illegal fishing enforcement and marine insurance all lack persistent all-weather coverage"
+   },
+   "ip": null
+  },
+  "institutions": [
+   {
+    "name": "ISRO",
+    "relation": "Founder's previous employment"
+   },
+   {
+    "name": "National Instruments",
+    "relation": "Founder's previous employment"
+   },
+   {
+    "name": "Techstars",
+    "relation": "Accelerator"
+   }
+  ],
+  "tech_approach": "SAR + AIS maritime satellites",
+  "bottlenecks": [
+   "New ways to see Earth from orbit"
+  ],
+  "investor_edges": [
+   {
+    "name": "Alpha Wave Ventures",
+    "role": "Participant",
+    "round": null,
+    "date": null
+   },
+   {
+    "name": "Elevation Capital",
+    "role": "Participant",
+    "round": null,
+    "date": null
+   },
+   {
+    "name": "All In Capital",
+    "role": "Participant",
+    "round": null,
+    "date": null
+   },
+   {
+    "name": "Techstars",
+    "role": "Participant",
+    "round": null,
+    "date": null
+   },
+   {
+    "name": "Sustainable Ocean Alliance",
+    "role": "Participant",
+    "round": null,
+    "date": null
+   },
+   {
+    "name": "CE-Ventures",
+    "role": "Participant",
+    "round": null,
+    "date": null
+   }
+  ]
+ },
+ {
+  "first_found": "2026-12-16",
+  "date_added": "2026-12-16",
+  "assessed_on": "2026-12-16",
+  "last_verified": "2026-12-16",
+  "last_changed": "2026-12-16",
+  "last_substantive_update": "2026-12-16",
+  "dates_note": "Event date is when it happened; source date is when it was reported.",
+  "rdi_status": "Demonstrated milestone suggests TRL 4+; eligibility unverified",
+  "rdi_eligibility": "Demonstrated milestone suggests TRL 4+; eligibility unverified",
+  "rdi_route": "TDB",
+  "role": "Core",
+  "uncontested": "No: VC-backed",
+  "diligence": true,
+  "peers_source": "Claude's comparison from general knowledge, not from the cited source",
+  "id": "octobotics",
+  "company": "Octobotics",
+  "founders": "Ishan Bhatnagar, Gulshan Kumar",
+  "institution": "MERI Kolkata alumni (marine engineering)",
+  "location": "Noida",
+  "sector": "Robotics & automation",
+  "tech": "Magnetic crawler robots that carry phased-array ultrasonic sensors to inspect ship hulls, tanks, pipes, welds and rail track",
+  "problem": "Inspectors still climb into tanks and onto hulls to test steel thickness and welds, which is slow, shuts down assets and puts people at risk",
+  "eli12": "Steel in ships, oil tanks and pipelines rusts and cracks from the inside where you can't see. Inspectors use ultrasound, like a doctor scanning a belly, to measure how thick the metal still is. Octobotics' robots stick to the steel with magnets and crawl across it doing the scan, so a person doesn't have to hang off a ship's side or climb into a tank.",
+  "signal_type": "Funding",
+  "signal": "About ₹10 Cr seed round led by Navam Capital, with BYT Capital participating",
+  "source_name": "Entrepreneur India",
+  "source_url": "https://india.entrepreneur.com/news-and-trends/robotics-startup-octobotics-raises-inr-10-cr-in-seed-funding/502512",
+  "signal_date": "2026-02-06",
+  "funding": "About ₹10 Cr seed (Feb 2026) led by Navam Capital",
+  "stage": 5,
+  "stage_label": "Early revenue",
+  "entry_window": "Next raise: Series A",
+  "next_raise": "Next raise: Series A",
+  "fit": 5,
+  "team": 4,
+  "market": 4,
+  "ip": 3,
+  "confidence": "High",
+  "evidence_confidence": "High",
+  "why": "Paying customers in the Indian Navy and state oil refiners are rare at seed for industrial robotics; the question is whether revenue per robot scales past service-style inspections.",
+  "rdi_sector": "Robotics",
+  "trl": "TRL 7–8 (est.)",
+  "trl_estimate": "TRL 7–8 (est.)",
+  "trl_basis": "Robots in paid use with named customers including the Indian Navy, IOCL and BPCL (YourStory, Jul 2026)",
+  "round_tab": "Seed",
+  "latest_round": "Seed · ₹10 Cr · Feb 2026",
+  "lead_investor": "Navam Capital",
+  "lead_partner": "Not named in coverage",
+  "founder_snapshot": "Two marine engineers who met at MERI Kolkata. Ishan Bhatnagar ran maritime operations and automation at BW Maritime (Singapore); Gulshan Kumar was an O&M engineer at dredging firm DEME. Founded 2020.",
+  "global_peers": [
+   {
+    "name": "Gecko Robotics",
+    "region": "US",
+    "note": "Wall-climbing robots with ultrasonic inspection for industrial assets"
+   },
+   {
+    "name": "Invert Robotics",
+    "region": "New Zealand",
+    "note": "Climbing inspection robots for tanks and vessels"
+   },
+   {
+    "name": "Eddyfi Technologies",
+    "region": "Canada",
+    "note": "NDT instruments and robotic inspection systems"
+   }
+  ],
+  "judge_on": [
+   "Revenue mix: robot sales or leases versus inspection services",
+   "Repeat orders from Navy and refinery customers",
+   "IECEx/ATEX certification for hazardous zones, which the seed round is funding"
+  ],
+  "website": "https://www.octobotics.tech",
+  "linkedin": null,
+  "clients": {
+   "status": "Named",
+   "items": [
+    "Indian Navy",
+    "Indian Oil Corporation (IOCL)",
+    "BPCL",
+    "HPCL",
+    "Aarti Industries",
+    "GSFC",
+    "Saudi S-Chem"
+   ]
+  },
+  "financials": {
+   "rows": [
+    {
+     "fy": "Last FY (per company)",
+     "revenue": "About ₹2 Cr",
+     "net": "Not in source"
+    }
+   ],
+   "source": "https://aniweb.voxturr.us/news/business/ai-enabled-ndt-robotics-startup-octobotics-raises-rs-10-crore-in-series-seed-funding-to-transform-asset-integrity-across-industries20260206161032",
+   "note": "Company-stated figure in its funding release; not checked against MCA filings here."
+  },
+  "team_strengths": [
+   "Founders are marine engineers who worked on the vessels and assets they now inspect",
+   "Named paying customers across navy, refining and chemicals"
+  ],
+  "team_gaps": [
+   "No named software or AI lead in coverage",
+   "Certification for explosive atmospheres (IECEx/ATEX) still to be won"
+  ],
+  "founders_detail": [
+   {
+    "name": "Ishan Bhatnagar",
+    "role": "Co-founder",
+    "background": "Managed maritime operations and automation at BW Maritime, Singapore; MERI Kolkata"
+   },
+   {
+    "name": "Gulshan Kumar",
+    "role": "Co-founder",
+    "background": "Operations and maintenance engineer at DEME; MERI Kolkata"
+   }
+  ],
+  "rubric": {
+   "business": [
+    "Paid pilots converting into fleet orders",
+    "Customer concentration: share of revenue from the top client",
+    "Deployment time per site"
+   ],
+   "financial": [
+    "Revenue per robot per month (robot-as-a-service)",
+    "Hardware gross margin",
+    "Payback period for the customer",
+    "Burn per deployed unit"
+   ],
+   "technical": [
+    "Uptime and interventions per 100 operating hours",
+    "Bill-of-materials cost against imported equivalents",
+    "Share of components made in India"
+   ]
+  },
+  "investors": [
+   "Navam Capital",
+   "BYT Capital"
+  ],
+  "institution_tags": [
+   "MERI Kolkata"
+  ],
+  "last_funding": {
+   "stage": "Seed",
+   "amount": "₹10 Cr",
+   "date": "2026-02",
+   "lead": "Navam Capital",
+   "status": "Completed"
+  },
+  "latest_signal": {
+   "kind": "Funding",
+   "summary": "About ₹10 Cr seed led by Navam Capital to fund product work, certification and expansion to Singapore and the Middle East",
+   "event_date": "2026-02-06",
+   "source_date": "2026-02-06"
+  },
+  "demonstrated": [
+   "Magnetic crawler robots with phased-array ultrasound in paid use",
+   "Named customers including the Indian Navy, IOCL, BPCL and HPCL",
+   "Three granted patents (Inc42)"
+  ],
+  "unproven": [
+   "Hazardous-zone certification (IECEx/ATEX)",
+   "Scaling beyond service-led inspections to repeatable product revenue"
+  ],
+  "would_change": [
+   "A multi-site or fleet contract with a refiner or the Navy",
+   "Certification that opens offshore and hazardous-area work abroad"
+  ],
+  "team_factors": {
+   "domain": {
+    "score": 4,
+    "evidence": "Marine engineers with ship operations and dredging O&M experience"
+   },
+   "commercial": {
+    "score": 4,
+    "evidence": "Paying customers including the Indian Navy and three state oil companies"
+   },
+   "complementarity": null,
+   "execution": {
+    "score": 4,
+    "evidence": "Several products shipped (rail, weld and hard-to-reach inspection); about ₹2 Cr revenue"
+   }
+  },
+  "team_basis": "3 of 4 team factors have evidence",
+  "factor_evidence": {
+   "fit": {
+    "score": 5,
+    "rationale": "Industrial robotics for hazardous inspection with Indian end users"
+   },
+   "market": {
+    "score": 4,
+    "rationale": "Hull, tank, pipeline and rail inspection are recurring, regulation-driven spends"
+   },
+   "ip": {
+    "score": 3,
+    "rationale": "Three granted patents (robotic arm design and two NDT applications in rail), two more under review (Inc42)"
+   }
+  },
+  "institutions": [
+   {
+    "name": "MERI Kolkata",
+    "relation": "Founders' education"
+   },
+   {
+    "name": "BW Maritime",
+    "relation": "Founder's previous employment"
+   },
+   {
+    "name": "DEME",
+    "relation": "Founder's previous employment"
+   }
+  ],
+  "tech_approach": "Magnetic crawler NDT robots",
+  "bottlenecks": [
+   "Robots for hard or dull work"
+  ],
+  "investor_edges": [
+   {
+    "name": "Navam Capital",
+    "role": "Lead",
+    "round": "Seed",
+    "date": "2026-02"
+   },
+   {
+    "name": "BYT Capital",
+    "role": "Participant",
+    "round": null,
+    "date": null
+   }
+  ]
  }
 ]

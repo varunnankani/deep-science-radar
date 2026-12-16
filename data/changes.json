@@ -789,5 +789,19 @@
   "company": "SatLeo Labs",
   "kind": "New signal",
   "summary": "TAPAS-1 thermal payload launched on SpaceX Transporter-18 aboard Dhruva Space LEAP-2 (2 Oct 2026)."
+ },
+ {
+  "date": "2026-12-16",
+  "company_id": "piersight",
+  "company": "PierSight",
+  "kind": "New company",
+  "summary": "Added PierSight (Space & earth observation, Seed)."
+ },
+ {
+  "date": "2026-12-16",
+  "company_id": "octobotics",
+  "company": "Octobotics",
+  "kind": "New company",
+  "summary": "Added Octobotics (Robotics & automation, Seed)."
  }
 ]

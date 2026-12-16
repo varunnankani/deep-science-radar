@@ -735,5 +735,58 @@
    "InnoVen Capital India Fund II"
   ],
   "website": null
+ },
+ {
+  "id": "byt-capital",
+  "name": "BYT Capital",
+  "type": "Venture fund",
+  "aliases": [],
+  "website": null
+ },
+ {
+  "id": "all-in-capital",
+  "name": "All In Capital",
+  "type": "Venture fund",
+  "aliases": [],
+  "website": null
+ },
+ {
+  "id": "alpha-wave-ventures",
+  "name": "Alpha Wave Ventures",
+  "type": "Venture fund",
+  "aliases": [],
+  "website": null
+ },
+ {
+  "id": "elevation-capital",
+  "name": "Elevation Capital",
+  "type": "Venture fund",
+  "aliases": [],
+  "website": null
+ },
+ {
+  "id": "techstars",
+  "name": "Techstars",
+  "type": "Accelerator or incubator",
+  "aliases": [],
+  "website": null
+ },
+ {
+  "id": "sustainable-ocean-alliance",
+  "name": "Sustainable Ocean Alliance",
+  "type": "Not classified",
+  "aliases": [
+   "Seabird Ventures"
+  ],
+  "website": null
+ },
+ {
+  "id": "ce-ventures",
+  "name": "CE-Ventures",
+  "type": "Corporate venture arm",
+  "aliases": [
+   "Crescent Enterprises"
+  ],
+  "website": null
  }
 ]
