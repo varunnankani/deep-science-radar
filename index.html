@@ -295,6 +295,8 @@
   #dsr-observatory .dsr-node.vc.selected:before,#dsr-observatory .dsr-node.vc.selected:after{border-color:#edc88d65}
   #dsr-observatory .dsr-node-label{position:absolute;top:43px;left:50%;transform:translateX(-50%);font-size:11px;white-space:nowrap;letter-spacing:.05px;text-shadow:0 2px 5px #080e18,0 0 6px #080e18;font-weight:400;pointer-events:none}
   #dsr-observatory .dsr-node.selected .dsr-node-label{font-size:12px;color:var(--dsr-text);font-weight:500}
+  #dsr-observatory .dsr-node:has(> .dsr-node-label:not(.dsr-off)){z-index:2}
+  #dsr-observatory .dsr-node-label:not(.dsr-off){text-shadow:0 0 2px #080e18,0 0 4px #080e18,0 2px 6px #080e18,0 0 10px #080e18}
   #dsr-observatory .dsr-field-footer{min-height:44px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:8px 20px 14px;font-size:11px;color:var(--dsr-muted)}
   #dsr-observatory .dsr-legend{display:flex;gap:18px}
   #dsr-observatory .dsr-legend span{display:flex;align-items:center;gap:6px}
@@ -1298,8 +1300,9 @@
         if (!show) { if (e.path) { e.path.style.display = 'none'; e.particle.style.display = 'none'; } return; }
         edgeEl(e); const active = V.litEdges.has(e.id); const recent = !active && S.recent && e.dv && (TODAY - e.dv) / 864e5 <= S.recent;
         e.path.style.display = '';
-        e.path.setAttribute('stroke', active ? (V.violet ? '#b3a0ff' : '#67bfce') : recent ? '#edc88d' : '#2a3b50');
-        e.path.setAttribute('stroke-opacity', active ? '.68' : recent ? '.5' : '.28');
+        const idleE = !S.sel && !V.em;
+        e.path.setAttribute('stroke', active ? (V.violet ? '#b3a0ff' : '#67bfce') : recent ? '#edc88d' : idleE ? '#3b5a76' : '#2a3b50');
+        e.path.setAttribute('stroke-opacity', active ? '.68' : recent ? '.5' : idleE ? '.5' : '.28');
         e.path.setAttribute('stroke-width', active ? '1.25' : '1');
         e.path.setAttribute('stroke-dasharray', e.documented ? '' : '3 3');
         e.particle.style.display = active ? '' : 'none'; e.particle.setAttribute('fill', V.violet ? '#d3c8ff' : '#a9f5fb');
@@ -1402,6 +1405,14 @@
       if (uniq.length) { ev.append(document.createElement('br'), 'Sources: '); uniq.slice(0, 6).forEach((s2, i) => { if (i) ev.append(', '); const a = document.createElement('a'); a.href = s2.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = s2.name; ev.append(a); }); if (uniq.length > 6) ev.append(' and ' + (uniq.length - 6) + ' more'); }
       txt('[data-announcement]', S.compare ? m.rows.length + ' shared companies highlighted.' : S.sel ? m.name + ' selected. ' + m.rows.length + ' direct connections highlighted.' : '');
     }
+    // Escape: back to the default view (entire network, funding lens, nothing selected, layout and zoom reset)
+    function resetView() {
+      stopTool(); S.compare = false; S.a = null; S.b = null; S.bar = null; S.sel = null; S.hover = null;
+      S.lens = 'funding'; S.scope = 'global'; S.focus = null; S.hops = 1; S.expanded.clear();
+      S.sector = ''; S.stage = ''; S.btype = ''; S.isolated = false; S.founders = false; S.peers = false; S.sectors = false; S.recent = 0;
+      pins.clear(); const srch = q('#dsr-search'); if (srch) srch.value = '';
+      d3.select(graph).call(zoom.transform, d3.zoomIdentity); refresh();
+    }
     function select(id) { stopTool(); S.compare = false; if (S.bar === 'tools') S.bar = null; S.sel = id; if (S.scope === 'local' && !V.vis.has(id)) S.focus = id; refresh(); }
     function goTo(id) {
       const n = G.nodes.get(id); if (!n) return;
@@ -1458,6 +1469,15 @@
       const items = [...V.vis].map((id) => G.nodes.get(id)).filter((n) => n.el).map((n) => [prio(n), n]).sort((a, b) => a[0] - b[0]);
       const crowded = V.vis.size > 40 && T.k < 1.6;
       if (dim) items.forEach(([p, n]) => { if (p > 1) return; const pos = P.get(n.id); if (pos) boxes.push([pos.x - 8, pos.y - 8, pos.x + 8, pos.y + 8]); });
+      // idle view (nothing selected): keep labels off the dots and name only the best-connected hubs
+      const idle = !dim && !V.active.size && !V.em;
+      let hubs = null; const dots = [];
+      if (idle) {
+        items.forEach(([, n]) => { const pos = P.get(n.id); if (pos) dots.push([pos.x - 8, pos.y - 8, pos.x + 8, pos.y + 8]); });
+        const deg = new Map(); V.edges.forEach((e) => { deg.set(e.s, (deg.get(e.s) || 0) + 1); deg.set(e.t, (deg.get(e.t) || 0) + 1); });
+        const cap = width < 700 ? 8 : T.k >= 1.6 ? 60 : 18;
+        hubs = new Set([...V.vis].sort((a, b) => (deg.get(b) || 0) - (deg.get(a) || 0)).slice(0, cap));
+      }
       items.forEach(([p, n]) => {
         const pos = P.get(n.id); if (!pos) return;
         const big = V.active.has(n.id); const w = measure(n.label, big) + 4, h = big ? 17 : 15;
@@ -1465,11 +1485,17 @@
         // the reference places labels below; lit labels may move above or to a side only to stay legible
         const cand = { below: [pos.x - w / 2, pos.y + 21, pos.x + w / 2, pos.y + 21 + h], above: [pos.x - w / 2, pos.y - 21 - h, pos.x + w / 2, pos.y - 21], right: [pos.x + 12, pos.y - h / 2, pos.x + 12 + w, pos.y + h / 2], left: [pos.x - 12 - w, pos.y - h / 2, pos.x - 12, pos.y + h / 2] };
         let place = 'below', box = cand.below;
-        if (p <= 1 && hit(box)) { for (const k of ['above', 'right', 'left']) if (!hit(cand[k])) { place = k; box = cand[k]; break; } }
+        if (hubs && hubs.has(n.id)) {
+          const hd = (bx) => dots.some((o) => bx[0] < o[2] && bx[2] > o[0] && bx[1] < o[3] && bx[3] > o[1]);
+          const order = ['below', 'above', 'right', 'left'];
+          const k = order.find((k2) => !hit(cand[k2]) && !hd(cand[k2])) || order.find((k2) => !hit(cand[k2]));
+          if (k) { place = k; box = cand[k]; }
+        } else if (p <= 1 && hit(box)) { for (const k of ['above', 'right', 'left']) if (!hit(cand[k])) { place = k; box = cand[k]; break; } }
         let on = p <= 1 || !hit(box);
         if (n._place !== place) { n._place = place; const st = n.lab.style; st.top = st.bottom = st.left = st.right = st.transform = '';
           if (place === 'above') { st.top = 'auto'; st.bottom = '43px'; } else if (place === 'right') { st.top = '50%'; st.left = '34px'; st.transform = 'translateY(-50%)'; } else if (place === 'left') { st.top = '50%'; st.left = 'auto'; st.right = '34px'; st.transform = 'translateY(-50%)'; } }
         if ((width < 440 || (dim && crowded)) && !V.lit.has(n.id)) on = false;
+        if (hubs && !hubs.has(n.id)) on = false;
         if (on) boxes.push(box);
         if (n._labOn !== on) { n.lab.classList.toggle('dsr-off', !on); n._labOn = on; }
       });
@@ -1478,7 +1504,7 @@
     // ---------- camera (zoom/pan is the user's; node sizes stay constant)
     function setupDom() {
       root = $('dsr-observatory'); graph = q('[data-graph]'); svg = q('[data-edges]'); nodeLayer = q('[data-nodes]');
-      const ro = new ResizeObserver(() => { width = graph.clientWidth; height = graph.clientHeight; svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height); if (firstResize && width && width < 440 && !hashHasScope) { S.scope = 'local'; if (!S.focus) S.focus = S.sel; } if (width) firstResize = false; Q.clear(); D.clear(); if (G) refresh(); });
+      const ro = new ResizeObserver(() => { width = graph.clientWidth; height = graph.clientHeight; svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height); if (firstResize && width && width < 440 && !hashHasScope && S.sel) { S.scope = 'local'; if (!S.focus) S.focus = S.sel; } if (width) firstResize = false; Q.clear(); D.clear(); if (G) refresh(); });
       ro.observe(graph);
       if ('IntersectionObserver' in window) new IntersectionObserver((ents) => { LOOP.inView = ents[0].isIntersecting; if (LOOP.inView) kick(); }).observe(graph);
       document.addEventListener('visibilitychange', () => { if (!document.hidden) kick(); });
@@ -1510,7 +1536,7 @@
       q('#dsr-zoom-in').addEventListener('click', () => zoomBy(1.4)); q('#dsr-zoom-out').addEventListener('click', () => zoomBy(1 / 1.4));
       q('#dsr-fit').addEventListener('click', () => d3.select(graph).transition().duration(reduceMQ.matches ? 0 : 300).call(zoom.transform, d3.zoomIdentity));
       q('#dsr-reset').addEventListener('click', () => { pins.clear(); S.sector = ''; S.stage = ''; S.btype = ''; stopTool(); S.compare = false; S.scope = 'global'; S.hops = 1; S.expanded.clear(); d3.select(graph).call(zoom.transform, d3.zoomIdentity); refresh(); });
-      root.addEventListener('keydown', (e) => { if (e.key === 'Escape' && (S.compare || S.tool)) { stopTool(); S.compare = false; S.bar = null; refresh(); } });
+      document.addEventListener('keydown', (e) => { if (e.key !== 'Escape' || curPage !== 'network') return; if (document.activeElement && root.contains(document.activeElement)) document.activeElement.blur(); resetView(); });
       reduceMQ.addEventListener && reduceMQ.addEventListener('change', () => { if (reduceMQ.matches) { S.paused = true; refresh(); } });
     }
 
@@ -1530,11 +1556,11 @@
       const p = params || new URLSearchParams();
       hashHasScope = p.has('scope') || p.get('view') === 'local';
       const legacy = p.get('view');
-      S.lens = LENSES[p.get('lens')] ? p.get('lens') : legacy && LENSES[legacy] ? legacy : S.lens;
+      S.lens = LENSES[p.get('lens')] ? p.get('lens') : legacy && LENSES[legacy] ? legacy : 'funding';
       const sc = p.get('scope'); S.scope = sc === 'local' || sc === 'focus' || legacy === 'local' ? 'local' : 'global';
       S.focus = p.get('focus') || (legacy === 'local' ? p.get('sel') : null); if (S.focus && !G.nodes.has(S.focus)) S.focus = null;
       S.hops = p.get('hops') === '2' ? 2 : 1; S.expanded = new Set((p.get('exp') || '').split(',').filter((x) => G.nodes.has(x)));
-      S.sel = p.get('sel'); if (!S.sel || !G.nodes.has(S.sel)) { const best = ALL.slice().sort((a, b) => companyInvestors(b.id).length - companyInvestors(a.id).length)[0]; S.sel = best ? 'c:' + best.id : null; }
+      S.sel = p.get('sel'); if (!S.sel || !G.nodes.has(S.sel)) S.sel = null;
       S.sector = p.get('sector') || ''; S.stage = p.get('stage') || ''; S.btype = p.get('btype') || '';
       stopTool(); S.compare = p.get('compare') === '1'; S.bar = null;
       if (S.compare) { S.a = p.get('a'); S.b = p.get('b'); }
